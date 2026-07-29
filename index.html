@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidad — Streakly</title>
+  <style>
+    :root {
+      --bg: #0B0B0F;
+      --card: #15151c;
+      --text: #EDEDF2;
+      --muted: #9A9AA8;
+      --accent: #7C5CFF;
+      --border: #26262f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 24px 96px; }
+    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+    .brand .dot {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(140deg, var(--accent), #A88BFF);
+      display: grid; place-items: center; font-size: 18px;
+    }
+    .brand h1 { font-size: 22px; margin: 0; letter-spacing: -0.3px; }
+    h2 { font-size: 18px; margin-top: 36px; letter-spacing: -0.2px; }
+    h3 { font-size: 15px; margin-top: 24px; color: var(--text); }
+    p, li { color: var(--text); font-size: 15px; }
+    .muted { color: var(--muted); font-size: 13px; }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-top: 20px;
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+    .tag {
+      display: inline-block; font-size: 12px; color: var(--accent);
+      border: 1px solid var(--accent); border-radius: 999px;
+      padding: 2px 10px; margin-bottom: 20px;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #FFFFFF; --card: #F6F6F9; --text: #16161C; --muted: #6A6A78; --border: #E4E4EC; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <div class="dot">🔥</div>
+      <h1>Streakly</h1>
+    </div>
+    <span class="tag">Política de Privacidad</span>
+
+    <p class="muted">Última actualización: 23 de julio de 2026</p>
+
+    <p>
+      Esta Política de Privacidad describe cómo la aplicación <strong>Streakly</strong> ("la App",
+      "nosotros") trata tu información. Streakly es una aplicación de seguimiento de hábitos diseñada
+      con un enfoque de privacidad: <strong>funciona en local y sin conexión de forma predeterminada</strong>,
+      y la sincronización en la nube es completamente opcional.
+    </p>
+
+    <div class="card">
+      <strong>Resumen rápido</strong>
+      <ul>
+        <li>No mostramos anuncios ni vendemos tus datos.</li>
+        <li>No usamos rastreadores publicitarios ni de terceros.</li>
+        <li>Tus hábitos se guardan en tu dispositivo. Solo salen de él si tú activas la cuenta y la sincronización.</li>
+        <li>Puedes usar toda la App sin crear ninguna cuenta.</li>
+      </ul>
+    </div>
+
+    <h2>1. Información que tratamos</h2>
+
+    <h3>a) Datos que se guardan en tu dispositivo</h3>
+    <p>
+      De forma predeterminada, toda tu información —hábitos, registros diarios, rachas, estadísticas,
+      logros y preferencias— se almacena <strong>localmente en tu dispositivo</strong>. No se envía a
+      ningún servidor a menos que actives una cuenta.
+    </p>
+
+    <h3>b) Datos de cuenta (opcional)</h3>
+    <p>
+      Si decides crear una cuenta para sincronizar y respaldar tus datos, tratamos:
+    </p>
+    <ul>
+      <li><strong>Correo electrónico y contraseña</strong>, para autenticarte. La contraseña se gestiona de forma segura y nunca la almacenamos en texto plano.</li>
+      <li><strong>Tus hábitos, registros y grupos</strong>, para sincronizarlos entre tus dispositivos y mantener una copia de seguridad.</li>
+    </ul>
+    <p class="muted">
+      Estos datos se alojan en nuestro proveedor de infraestructura Supabase, con controles de acceso
+      que garantizan que solo tú puedes leer y escribir tu propia información.
+    </p>
+
+    <h3>c) Notificaciones</h3>
+    <p>
+      La App puede enviarte recordatorios locales (generados en tu propio dispositivo). Requiere tu
+      permiso, que puedes conceder o revocar en cualquier momento desde los ajustes del sistema. No
+      usamos notificaciones push a través de servidores externos.
+    </p>
+
+    <h2>2. Para qué usamos la información</h2>
+    <ul>
+      <li>Proporcionar las funciones de la App (seguimiento de hábitos, rachas, estadísticas, logros).</li>
+      <li>Autenticarte y sincronizar tus datos entre dispositivos, si activas la cuenta.</li>
+      <li>Enviarte los recordatorios que tú configures.</li>
+    </ul>
+    <p>No usamos tus datos para publicidad, perfilado ni los compartimos con terceros con fines comerciales.</p>
+
+    <h2>3. Con quién compartimos la información</h2>
+    <p>
+      No vendemos ni alquilamos tus datos. Solo compartimos información con el proveedor de
+      infraestructura necesario para operar la sincronización opcional:
+    </p>
+    <ul>
+      <li><strong>Supabase</strong> — alojamiento de la base de datos y autenticación de cuentas. Consulta su política de privacidad en <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a>.</li>
+    </ul>
+
+    <h2>4. Conservación y eliminación</h2>
+    <p>
+      Los datos locales permanecen en tu dispositivo hasta que borres la App o los elimines desde
+      ella. Si tienes cuenta, tus datos sincronizados se conservan mientras la cuenta exista. Puedes
+      solicitar la eliminación de tu cuenta y de todos tus datos asociados escribiéndonos al correo de
+      contacto que aparece más abajo; los eliminaremos de nuestros sistemas.
+    </p>
+
+    <h2>5. Seguridad</h2>
+    <p>
+      Aplicamos medidas técnicas razonables para proteger tu información, incluido el cifrado en
+      tránsito (HTTPS) y controles de acceso por usuario. Ningún sistema es 100 % seguro, pero
+      trabajamos para proteger tus datos.
+    </p>
+
+    <h2>6. Menores</h2>
+    <p>
+      Streakly no está dirigida a menores de 13 años y no recopilamos conscientemente datos de menores
+      de esa edad.
+    </p>
+
+    <h2>7. Tus derechos</h2>
+    <p>
+      Puedes acceder, corregir o eliminar tus datos en cualquier momento desde la App o solicitándolo
+      por correo. Si te encuentras en la UE/EEE, dispones de los derechos que otorga el RGPD
+      (acceso, rectificación, supresión, portabilidad y oposición).
+    </p>
+
+    <h2>8. Cambios en esta política</h2>
+    <p>
+      Podemos actualizar esta política ocasionalmente. Publicaremos la versión vigente en esta misma
+      página con su fecha de actualización.
+    </p>
+
+    <h2>9. Contacto</h2>
+    <p>
+      Si tienes preguntas sobre esta Política de Privacidad o quieres ejercer tus derechos, escríbenos a:
+      <br />
+      <a href="mailto:carloscdr1990@gmail.com">carloscdr1990@gmail.com</a>
+    </p>
+
+    <hr />
+    <p class="muted">© 2026 Streakly. Todos los derechos reservados.</p>
+  </div>
+</body>
+</html>
